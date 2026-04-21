@@ -1,0 +1,9 @@
+artifacts/
+data/
+logs/
+mlruns/
+mlartifacts/
+_pycache__/
+*.pyc
+venv/
+.env/

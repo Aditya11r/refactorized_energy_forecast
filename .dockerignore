@@ -1,0 +1,39 @@
+# Ignore unnecessary files
+.git
+.gitignore
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Virtual env
+venv/
+.env/
+
+# Data / models (VERY IMPORTANT)
+data/
+datasets/
+models/
+*.csv
+*.h5
+*.pkl
+
+# Logs
+logs/
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Node (if any)
+node_modules/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Docker
+Dockerfile
+docker-compose.yml
